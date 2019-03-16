@@ -1,5 +1,3 @@
-# Fork Updates
-
 For a detail view of all the updates done to this fork (or these forks), take a look at the [Git history](https://github.com/slothsoft/maven-php-plugin/commits/master).
 
 The last comit of [php-maven](https://github.com/php-maven) was on Nov 22, 2012, the first of [slothsoft](https://github.com/slothsoft) on Mar 14, 2019. 
