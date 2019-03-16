@@ -1,3 +1,1 @@
-#  Maven PHP Plug-in
-
-- [Fork Updates](./Fork Updates)
+- **[Fork Updates](Fork-Updates)** - For a detailed overview of all the updates done to this fork
