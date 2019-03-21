@@ -2,7 +2,7 @@ For a detailed overview of all the updates done to this fork (or these forks), t
 
 The last comit of [php-maven](https://github.com/php-maven) was on November 22, 2012, the first of [slothsoft](https://github.com/slothsoft) on March 14, 2019. 
 
-## Merged Repositories
+# Merged Repositories
 
 This repository is a fork of <https://github.com/php-maven/maven-php-plugin>. Additionally, the following repositories were merged into it as well:
 
@@ -62,3 +62,12 @@ cd..
 rmdir %repository% /Q /s
 goto:eof
 ```
+
+
+
+# Notable Other Changes
+
+- removed Cobertura and checkstyle (no real code changes are planned and if they are, these tools will be enabled again)
+- removed `maven-site-plugin` because there will be no custom website for this plug-in, only this wiki
+- removed distribution management because these plug-ins will be released into Maven Central in the future
+- decluttered all the _pom.xml_ files (removed everything I don't know or care for) to make them easier to maintain / review
