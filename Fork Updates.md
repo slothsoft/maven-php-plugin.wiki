@@ -2,6 +2,13 @@ For a detailed overview of all the updates done to this fork (or these forks), t
 
 The last comit of [php-maven](https://github.com/php-maven) was on November 22, 2012, the first of [slothsoft](https://github.com/slothsoft) on March 14, 2019. 
 
+This document contains:
+
+- [Merged Repositories](#merged-repositories) - the repositories that were merged into this fork
+- [Notable Other Changes](#notable-other-changes) - a list of general changes that were done
+
+
+
 # Merged Repositories
 
 This repository is a fork of <https://github.com/php-maven/maven-php-plugin>. Additionally, the following repositories were merged into it as well:
@@ -67,7 +74,13 @@ goto:eof
 
 # Notable Other Changes
 
-- removed Cobertura and checkstyle (no real code changes are planned and if they are, these tools will be enabled again)
-- removed `maven-site-plugin` because there will be no custom website for this plug-in, only this wiki
-- removed distribution management because these plug-ins will be released into Maven Central in the future
-- decluttered all the _pom.xml_ files (removed everything I don't know or care for) to make them easier to maintain / review
+| Change        | Reason        |
+| ------------- | ------------- |
+| Removed Cobertura and checkstyle  | no real code changes are planned and if they are, these tools or similar ones will be enabled again  |
+| removed `maven-site-plugin`  | there will be no custom website for this plug-in, only this wiki  |
+| removed distribution management  | these plug-ins will be released into Maven Central in the future  |
+| decluttered all the _pom.xml_ files <br> (removed everything I don't know or care for)  | to make them easier to maintain / review  |
+| modified Maven parent structure  | makes versions easier to maintain, since they're supposed to be stored in one single file (the uppermost _pom.xml_)  |
+| changed version to 0.9  | these projects need a re-release, but something might have been broken during the update process, so it's not a 1.0.0 (yet?)  |
+| changed group ID  | this project should be released to Maven Central, but Slothsoft can only release into the group `de.slothsoft` per definition  |
+
