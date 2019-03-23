@@ -83,4 +83,5 @@ goto:eof
 | modified Maven parent structure  | makes versions easier to maintain, since they're supposed to be stored in one single file (the uppermost _pom.xml_)  |
 | changed version to 0.9  | these projects need a re-release, but something might have been broken during the update process, so it's not a 1.0.0 (yet?)  |
 | changed group ID  | this project should be released to Maven Central, but Slothsoft can only release into the group `de.slothsoft` per definition  |
+| added `@author` | to comply with the [Apache License 2.0](https://github.com/php-maven/phpmaven-common-parent/blob/master/LICENSE) 4 (b) _"You must cause any modified files to carry prominent notices stating that You changed the files."_ | 
 
