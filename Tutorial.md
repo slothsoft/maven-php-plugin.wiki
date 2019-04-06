@@ -103,7 +103,7 @@ See javadoc for details. This configuration is used for every invocation of php 
 				<configuration>
 					<executableConfig>
 						<includePath>
-							<path>S:\\Development\\workspaces\\PHPMaven\\maven-php-plugin\\wiki/thirdparty</path>
+							<path>S:\\Development\\workspaces\\PHPMaven\\maven-php-plugin.build\\wiki/thirdparty</path>
 						</includePath>
 					</executableConfig>
 				</configuration>
@@ -129,7 +129,7 @@ See javadoc for details. This configuration is used for every invocation of pear
 				<artifactId>maven-php-pear</artifactId>
 				
 				<configuration>
-					<installDir>S:\\Development\\workspaces\\PHPMaven\\maven-php-plugin\\wiki/target/pear-install</installDir>
+					<installDir>S:\\Development\\workspaces\\PHPMaven\\maven-php-plugin.build\\wiki/target/pear-install</installDir>
 				</configuration>
 			</plugin>
 		</plugins>

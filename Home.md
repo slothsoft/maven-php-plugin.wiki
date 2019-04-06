@@ -4,4 +4,4 @@ I added some short reminders on how to do stuff for future development:
 
 **How to...**
 
-- [Update Dependency Versions](Update-Dependency-Versions)
+- [Update Dependency Versions](how-to/Update-Dependency-Versions)

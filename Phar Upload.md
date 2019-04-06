@@ -26,7 +26,3 @@ mvn install:install-file -DgroupId=de.slothsoft.phars -Dpackaging=phar -Dfile=ph
 ```
 mvn deploy:deploy-file -DgeneratePom=false -DrepositoryId=nexus -Durl=http://localhost:8081/nexus/content/repositories/releases -DpomFile=pom.xml -Dfile=target/project-1.0.0.jar
 ```
-
-# External Links
-
-- [PHPUnit Phars](https://phar.phpunit.de/)
